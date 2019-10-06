@@ -20,6 +20,7 @@ Let's try using an example to understand how to use the library.
 }`
 
 4. Create a adapterProxy class
+
 `namespace ComboPatterns.AFAP.Example
 {
     public class AdapterProxy: AdapterProxyBase<DateTime>
@@ -34,7 +35,9 @@ Let's try using an example to understand how to use the library.
         }
     }
 }`
+
 5. Create a façade class
+
 `namespace ComboPatterns.AFAP.Example
 {
     public class Facade: FacadeBase
@@ -47,7 +50,9 @@ Let's try using an example to understand how to use the library.
         }
     }
 }`
+
 6. Create a factory class
+
 `namespace ComboPatterns.AFAP.Example
 {
     public class Factory: FactoryBase
@@ -67,6 +72,7 @@ Let's try using an example to understand how to use the library.
 }`
 
 Now change the main method and run the application.
+
 `namespace ComboPatterns.AFAP.Example
 {
     class Program
@@ -80,11 +86,11 @@ Now change the main method and run the application.
 }`
 
 In the console you can see approximately the following picture
-`Run factory`
-`type obj 'Facade'`
-`Start OurMethod`
-`type obj 'Adapter'`
-`method Convert: 65`
-`type obj 'AdapterProxy'`
-`type obj 'DateTime'`
-`method GetUtcDateTime: 10/6/2019 1:58:29 PM`
+Run factory
+type obj 'Facade'
+Start OurMethod
+type obj 'Adapter'
+method Convert: 65
+type obj 'AdapterProxy'
+type obj 'DateTime'
+method GetUtcDateTime: 10/6/2019 1:58:29 PM
