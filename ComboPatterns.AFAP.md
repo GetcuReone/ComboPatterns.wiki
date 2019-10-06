@@ -37,8 +37,7 @@ It does not override the Method GetAdapter, but implements the method CreateProx
 All methods can be overridden.
 more [here](https://github.com/GetcuReone/ComboPatterns/blob/master/ComboPatterns/ComboPatterns.AFAP/AdapterProxyBase.cs)
 
-
-
+## PS:
 The performance of classes in this library is checked by tests [here](https://github.com/GetcuReone/ComboPatterns/tree/master/ComboPatterns/Tests/ComboPatterns.AFAP.UnitTests).
 
 The main advantage of using this library is the ability to override the created objects. More can be in the [example](https://github.com/GetcuReone/ComboPatterns/wiki/ComboPatterns.AFAP-Example)
