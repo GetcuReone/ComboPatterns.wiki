@@ -6,8 +6,7 @@ Let's try using an example to understand how to use the library.
 2. Download our NuGet 'ComboPatterns'
 3. Create a adapter class
 
-`
-namespace ComboPatterns.AFAP.Example
+``namespace ComboPatterns.AFAP.Example
 {
     public class Adapter: AdapterBase
     {
@@ -18,8 +17,7 @@ namespace ComboPatterns.AFAP.Example
             return result;
         }
     }
-}
-`
+}``
 
 4. Create a adapterProxy class
 
