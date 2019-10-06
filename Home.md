@@ -7,3 +7,6 @@ For implementation, I used c # language.
 ## ComboPatterns
 This library contains a set of interfaces that will be used later for Implementation. More [here](https://github.com/GetcuReone/ComboPatterns/wiki/ComboPatterns)
 
+## ComboPatterns.AFAP
+This library contains an implementation of a combination of abstract factory, facade, adapter and proxy patterns. More [here](https://github.com/GetcuReone/ComboPatterns/wiki/ComboPatterns.AFAP)
+
