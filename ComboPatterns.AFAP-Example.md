@@ -6,9 +6,7 @@ Let's try using an example to understand how to use the library.
 2. Download our NuGet 'ComboPatterns'
 3. Create a adapter class
 
-`Create a adapter class
-
-namespace ComboPatterns.AFAP.Example
+`
 {
     public class Adapter: AdapterBase
     {
