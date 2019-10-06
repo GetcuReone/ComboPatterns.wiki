@@ -1,0 +1,1 @@
+# ComboPatterns.AFAP Example
