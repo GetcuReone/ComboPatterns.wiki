@@ -9,6 +9,7 @@ It implements methods:
 * CreateObject
 * GetFacade
 * GetAdapter
+
 All methods can be overridden. Most likely you will not have to call the method of creating objects directly.
 more [here](https://github.com/GetcuReone/ComboPatterns/blob/master/ComboPatterns/ComboPatterns.AFAP/FactoryBase.cs)
 
@@ -17,6 +18,7 @@ This class is an implementation of interface [IFacade](https://github.com/GetcuR
 It implements methods:
 * GetFacade
 * GetAdapter
+
 All methods can be overridden. 
 Also in this class there is a static method GetFacadeStatic. In fact, it just creates a new instance of the class, but does it through a method CreateObject the interface IAbstractFactory.
 more [here](https://github.com/GetcuReone/ComboPatterns/blob/master/ComboPatterns/ComboPatterns.AFAP/FacadeBase.cs)
@@ -25,6 +27,7 @@ more [here](https://github.com/GetcuReone/ComboPatterns/blob/master/ComboPattern
 This class is an implementation of interface [IAdapter](https://github.com/GetcuReone/ComboPatterns/blob/master/ComboPatterns/ComboPatterns/Interfaces/IAdapter.cs).
 It implements methods:
 * GetAdapter
+
 All methods can be overridden. 
 Also in this class there is a static method GetAdapterStatic. In fact, it just creates a new instance of the class, but does it through a method CreateObject the interface IAbstractFactory.
 more [here](https://github.com/GetcuReone/ComboPatterns/blob/master/ComboPatterns/ComboPatterns.AFAP/AdapterBase.cs)
