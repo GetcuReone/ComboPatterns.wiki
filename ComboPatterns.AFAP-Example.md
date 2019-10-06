@@ -91,11 +91,13 @@ Now change the main method and run the application.
 }`
 
 In the console you can see approximately the following picture
-Run factory
-type obj 'Facade'
-Start OurMethod
-type obj 'Adapter'
-method Convert: 65
-type obj 'AdapterProxy'
-type obj 'DateTime'
-method GetUtcDateTime: 10/6/2019 1:58:29 PM
+* Run factory
+* type obj 'Facade'
+* Start OurMethod
+* type obj 'Adapter'
+* method Convert: 65
+* type obj 'AdapterProxy'
+* type obj 'DateTime'
+* method GetUtcDateTime: 10/6/2019 1:58:29 PM
+
+So you are convinced that all facades, adapters and proxies are created through the method of creating factory objects. An example of the usefulness of this approach is the creation of unit tests. To create them it is not necessary to rewrite factories or even facades. You can simply lock up the method of creating factory objects and return the values you need in the tests.
