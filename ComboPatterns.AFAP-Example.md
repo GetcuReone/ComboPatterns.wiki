@@ -24,6 +24,7 @@ Let's try using an example to understand how to use the library.
 
 `namespace ComboPatterns.AFAP.Example
 {
+
     public class AdapterProxy: AdapterProxyBase<DateTime>
     {
         public AdapterProxy() : base(() => DateTime.UtcNow) { }
@@ -41,6 +42,7 @@ Let's try using an example to understand how to use the library.
 
 `namespace ComboPatterns.AFAP.Example
 {
+
     public class Facade: FacadeBase
     {
         public void OurMethod()
@@ -56,6 +58,7 @@ Let's try using an example to understand how to use the library.
 
 `namespace ComboPatterns.AFAP.Example
 {
+
     public class Factory: FactoryBase
     {
         public override TObj CreateObject<TParameters, TObj>(Func<TParameters, TObj> factoryFunc, TParameters parameters)
@@ -76,6 +79,7 @@ Now change the main method and run the application.
 
 `namespace ComboPatterns.AFAP.Example
 {
+
     class Program
     {
         static void Main(string[] args)
