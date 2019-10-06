@@ -5,5 +5,5 @@ Over time, I will replenish the documentation. Implemented pattern combinations 
 For implementation, I used c # language.
 
 ## ComboPatterns
-This library contains a set of interfaces that will be used later for Implementation.
+This library contains a set of interfaces that will be used later for Implementation. More [here](https://github.com/GetcuReone/ComboPatterns/wiki/ComboPatterns)
 
