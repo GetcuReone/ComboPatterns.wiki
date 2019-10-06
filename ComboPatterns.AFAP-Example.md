@@ -18,6 +18,7 @@ Let's try using an example to understand how to use the library.
         }
     }
 }`
+
 4. Create a adapterProxy class
 `namespace ComboPatterns.AFAP.Example
 {
