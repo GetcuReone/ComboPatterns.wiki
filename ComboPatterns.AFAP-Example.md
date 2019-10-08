@@ -6,9 +6,9 @@ Let's try using an example to understand how to use the library.
 2. Download our NuGet 'ComboPatterns'
 3. Create a adapter class
 
-`namespace ComboPatterns.AFAP.Example
+~~~~
+namespace ComboPatterns.AFAP.Example
 {
-
     public class Adapter: AdapterBase
     {
         public long Convert(string longStr)
@@ -18,13 +18,14 @@ Let's try using an example to understand how to use the library.
             return result;
         }
     }
-}`
+}
+~~~~
 
 4. Create a adapterProxy class
 
-`namespace ComboPatterns.AFAP.Example
+~~~~
+namespace ComboPatterns.AFAP.Example
 {
-
     public class AdapterProxy: AdapterProxyBase<DateTime>
     {
         public AdapterProxy() : base(() => DateTime.UtcNow) { }
@@ -36,13 +37,14 @@ Let's try using an example to understand how to use the library.
             return result;
         }
     }
-}`
+}
+~~~~
 
 5. Create a façade class
 
-`namespace ComboPatterns.AFAP.Example
+~~~~
+namespace ComboPatterns.AFAP.Example
 {
-
     public class Facade: FacadeBase
     {
         public void OurMethod()
@@ -52,13 +54,14 @@ Let's try using an example to understand how to use the library.
             GetAdapter<AdapterProxy>().GetUtcDateTime();
         }
     }
-}`
+}
+~~~~
 
 6. Create a factory class
 
-`namespace ComboPatterns.AFAP.Example
+~~~~
+namespace ComboPatterns.AFAP.Example
 {
-
     public class Factory: FactoryBase
     {
         public override TObj CreateObject<TParameters, TObj>(Func<TParameters, TObj> factoryFunc, TParameters parameters)
@@ -73,13 +76,14 @@ Let's try using an example to understand how to use the library.
             GetFacade<Facade>().OurMethod();
         }
     }
-}`
+}
+~~~~
 
 Now change the main method and run the application.
 
-`namespace ComboPatterns.AFAP.Example
+~~~~
+namespace ComboPatterns.AFAP.Example
 {
-
     class Program
     {
         static void Main(string[] args)
@@ -88,7 +92,8 @@ Now change the main method and run the application.
             Console.ReadKey();
         }
     }
-}`
+}
+~~~~
 
 In the console you can see approximately the following picture
 * Run factory
