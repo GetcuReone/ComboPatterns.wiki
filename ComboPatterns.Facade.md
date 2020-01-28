@@ -1,15 +1,15 @@
-#ComboPatterns.Facade
+# ComboPatterns.Facade
 [FacadeBase](https://github.com/GetcuReone/ComboPatterns/blob/master/ComboPatterns/Facade/ComboPatterns.Facade/FacadeBase.cs) base class for facades
 
-##Properties
+## Properties
 ### Factory (protected)
 IAbstractFactory with which the facade was created
 
-##Methods
-###Create (static)
+## Methods
+### Create (static)
 Creation facade method. Uses a factory to create a new facade object
 
-###GetFacade
+### GetFacade
 Creation facade method. Use Create method with Factory property
 
 
