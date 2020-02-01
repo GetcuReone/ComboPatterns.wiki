@@ -1,4 +1,3 @@
-# ComboPatterns.Facade
 [FacadeBase](https://github.com/GetcuReone/ComboPatterns/blob/master/ComboPatterns/Facade/ComboPatterns.Facade/FacadeBase.cs) base class for facades
 
 ## Properties
