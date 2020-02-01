@@ -15,3 +15,6 @@ The performance of the FactoryBase is tested by [tests](https://github.com/Getcu
 ## ComboPatterns.Facade
 This project contains an implementation of the interface IFacade. More [here](https://github.com/GetcuReone/ComboPatterns/wiki/ComboPatterns.Facade)
 
+## ComboPatterns.Adapter
+This project contains an implementation of the interface IAdapter. More [here](https://github.com/GetcuReone/ComboPatterns/wiki/ComboPatterns.Adapter)
+
